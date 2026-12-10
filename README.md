@@ -14,7 +14,6 @@ Chase Rainwater, Nghi D. Q. Bui, Anh Nguyen, Duy Minh Ho Nguyen, Ngan Le
 [![Paper](https://img.shields.io/badge/arXiv-2605.23176-b31b1b.svg)](https://arxiv.org/abs/2605.23176)
 [![Project](https://img.shields.io/badge/Project-DriveSpatial-f4b183)](https://uark-aicv.github.io/DriveSpatial/)
 [![Dataset](https://img.shields.io/badge/🤗_Dataset-DriveSpatial-ffd21e)](https://huggingface.co/datasets/haov3830/DriveSpatial)
-[![Conference](https://img.shields.io/badge/NeurIPS_2026-E%26D-6840a6)](https://uark-aicv.github.io/DriveSpatial/)
 
 **15.6K QA pairs · 20 tasks · 5 driving datasets**
 
