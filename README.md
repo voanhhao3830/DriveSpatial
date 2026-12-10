@@ -17,7 +17,7 @@ Chase Rainwater, Nghi D. Q. Bui, Anh Nguyen, Duy Minh Ho Nguyen, Ngan Le
 
 **15.6K QA pairs · 20 tasks · 5 driving datasets**
 
-[![DriveSpatial overview](https://uark-aicv.github.io/DriveSpatial/assets/teaser.png)](https://uark-aicv.github.io/DriveSpatial/)
+[![DriveSpatial overview](assets/teaser.png)](https://uark-aicv.github.io/DriveSpatial/)
 
 </div>
 
