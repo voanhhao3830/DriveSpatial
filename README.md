@@ -38,7 +38,6 @@ The pipeline brings together **nuScenes, Argoverse 2, ONCE, Waymo, and TruckScen
 | Scene, relation, interaction, and occlusion extraction | [`data_collection/algorithms`](drivespatial-qa/data_collection/algorithms) |
 | Scene sampling | [`question_generation/samplers`](drivespatial-qa/question_generation/samplers) |
 | QA task generators | [`question_generation/tasks`](drivespatial-qa/question_generation/tasks) |
-| Multi-view and BEV visualization | [`question_generation/utils`](drivespatial-qa/question_generation/utils) |
 
 ## Getting started
 

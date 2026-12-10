@@ -105,6 +105,5 @@ The QA code is organized into the following stages:
 | Extract information | [`data_collection/algorithms`](data_collection/algorithms) | Derive scene context, relations, interactions, and occlusion information. |
 | Sample records | [`question_generation/samplers`](question_generation/samplers) | Select records for construction, relational, and temporal reasoning tasks. |
 | Generate questions | [`question_generation/tasks`](question_generation/tasks) | Build task-specific questions and answers. |
-| Render views | [`question_generation/utils`](question_generation/utils) | Produce multi-view and BEV visualizations. |
 
 The current code imports shared modules under `sources.*`, including database, dataset-enum, and sampling modules that are absent from this checkout. A complete installation and generation command will accompany their release. Until then, use the [released QA dataset](https://huggingface.co/datasets/haov3830/DriveSpatial) to access the benchmark pairs.
